@@ -1,0 +1,354 @@
+{
+  "questions": [
+    {
+      "question": "Pourquoi les méthodes classiques de détection d'anomalies 3D posent-elles problème pour les objets articulés ?",
+      "ground_truth": "Les méthodes classiques reposent sur un prior rigide : elles supposent que la géométrie normale est invariante à la pose et peut être alignée sur un modèle canonique. Pour des objets articulés, les charnières ou glissières créent des variations géométriques normales qui peuvent être confondues avec des anomalies, tandis que de vrais défauts structurels peuvent être masqués.",
+      "ground_truth_arxiv_ids": ["2604.26868v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Que propose ArtiAD pour évaluer la détection d'anomalies sur des objets articulés ?",
+      "ground_truth": "ArtiAD est présenté comme le premier grand benchmark pour la détection d'anomalies 3D sur objets articulés. Il contient 15 229 nuages de points, 39 catégories d'objets, des variations d'angles articulaires, six types d'anomalies structurelles, des annotations de configuration articulaire et un split seen/unseen pour tester l'interpolation et l'extrapolation.",
+      "ground_truth_arxiv_ids": ["2604.26868v1"],
+      "domain": "Computer Vision",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Comment la distillation de connaissances aide-t-elle la détection des usagers vulnérables sur du matériel embarqué ?",
+      "ground_truth": "La méthode entraîne un étudiant YOLOv8-S compact à imiter un enseignant YOLOv8-L. Elle obtient une compression 3,9x tout en gardant une meilleure robustesse à la quantification INT8 : l'étudiant distillé ne perd que 5,6 % de mAP, contre 23 % pour l'enseignant quantifié, et améliore la précision INT8 par rapport à l'entraînement direct.",
+      "ground_truth_arxiv_ids": ["2604.26857v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quel est le principe de ViCrop-Det pour mieux détecter les petits objets ?",
+      "ground_truth": "ViCrop-Det est une méthode sans entraînement qui utilise l'entropie d'attention spatiale du décodeur de détection pour repérer les zones ambiguës et saillantes. Elle réduit dynamiquement la région de confiance spatiale afin d'allouer le calcul aux zones où de petits objets risquent d'être perdus.",
+      "ground_truth_arxiv_ids": ["2604.26806v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Comment MemOVCD renforce-t-il le raisonnement temporel en détection de changement open-vocabulary ?",
+      "ground_truth": "MemOVCD reformule la détection de changement bi-temporelle comme un problème de suivi à deux images. Il utilise une propagation bidirectionnelle pondérée pour agréger les indices sémantiques dans les deux directions temporelles, ajoute des images de transition alignées par histogramme pour stabiliser la mémoire, puis fusionne des prédictions locales et globales.",
+      "ground_truth_arxiv_ids": ["2604.26774v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Quels résultats KAYRA rapporte-t-il dans son évaluation clinique pilote ?",
+      "ground_truth": "KAYRA est évalué sur 459 chromosomes issus de 10 métaphases et comparé à deux systèmes commerciaux. Il rapporte 98,91 % de précision de segmentation, 89,1 % de précision de classification et 89,76 % de précision de rotation, tout en proposant un déploiement cloud ou on-premise adapté aux contraintes de données cliniques.",
+      "ground_truth_arxiv_ids": ["2604.26869v1"],
+      "domain": "Computer Vision",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Comment Bridge intègre-t-il l'inférence causale dans la détection d'objets pour la généralisation de domaine ?",
+      "ground_truth": "Bridge apprend des bases de bas rang pour réaliser l'ajustement de porte d'entrée (front-door adjustment), ce qui bloque l'effet des confondants (illumination, co-occurrence, style) et réduit les corrélations spurieuses. Il filtre aussi les composantes redondantes et s'intègre avec des VFMs discriminatifs (DINOv2/3, SAM) et génératifs (Stable Diffusion).",
+      "ground_truth_arxiv_ids": ["2604.26820v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Quel problème MesonGS++ résout-il dans la compression post-entraînement des 3D Gaussian Splatting ?",
+      "ground_truth": "MesonGS++ résout le problème des nombreux hyperparamètres couplés (élagage, transformation, quantification) qui nécessitaient un réglage manuel laborieux. Il automatise la recherche d'hyperparamètres pour optimiser le compromis qualité/taille lors de la compression post-entraînement.",
+      "ground_truth_arxiv_ids": ["2604.26799v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Comment TAP exploite-t-il les Vision Foundation Models pour détecter les images générées par IA ?",
+      "ground_truth": "TAP exploite les tokens de patch des grands modèles pré-entraînés comme CLIP, au lieu de se limiter au token [CLS]. Cette approche capture mieux les artefacts locaux des images générées par IA que les représentations globales habituellement utilisées, améliorant la généralisation à des générateurs non vus.",
+      "ground_truth_arxiv_ids": ["2604.26772v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quelle est la spécificité de GLM-5V-Turbo parmi les modèles multimodaux pour les agents IA ?",
+      "ground_truth": "GLM-5V-Turbo est conçu comme un modèle de fondation natif pour agents multimodaux. Il combine perception visuelle, interprétation et capacité d'action sur des contextes hétérogènes — GUI, documents, vidéo — permettant aux agents de percevoir et d'agir dans des environnements réels au-delà du simple raisonnement langagier.",
+      "ground_truth_arxiv_ids": ["2604.26752v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Comment la méthode Learning Sparse BRDF réduit-elle le coût d'acquisition des matériaux pour le rendu réaliste ?",
+      "ground_truth": "La méthode apprend à sélectionner un petit nombre de mesures BRDF les plus informatives à partir d'un prior de réflectance appris. Elle combine un réseau de sélection et un prior latent pour reconstruire l'apparence complète du matériau à partir d'un sous-ensemble de mesures gonioreflectomètre, évitant les acquisitions denses coûteuses.",
+      "ground_truth_arxiv_ids": ["2604.26740v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Comment CurEvo améliore-t-il les frameworks d'auto-évolution pour la compréhension vidéo sans annotations humaines ?",
+      "ground_truth": "CurEvo introduit un curriculum guidé pour contrôler la progression de la difficulté lors de l'apprentissage autonome. Cela évite l'optimisation faiblement contrôlée et la progression incontrôlée typiques des méthodes sans annotations humaines, en structurant l'apprentissage du plus simple au plus complexe.",
+      "ground_truth_arxiv_ids": ["2604.26707v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "En quoi X-WAM dépasse-t-il les modèles du monde unifiés précédents comme UWM pour la robotique ?",
+      "ground_truth": "X-WAM unifie l'exécution d'actions robotiques en temps réel et la synthèse 4D haute fidélité (vidéo + reconstruction 3D) dans un seul framework. Contrairement à UWM qui modélise uniquement l'espace pixel 2D, X-WAM opère dans un espace 4D avec débruitage asynchrone pour gérer les différentes cadences temporelles entre action et synthèse.",
+      "ground_truth_arxiv_ids": ["2604.26694v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Quel verrou scientifique lève la méthode \"Hearing the Room Through the Shape of the Drum\" pour la captation sonore optique ?",
+      "ground_truth": "Les méthodes précédentes de captation optique des vibrations se concentraient sur des objets avec de bonnes réponses vibratoires. Cette méthode utilise les modes propres de vibration de surfaces quelconques pour récupérer le son de la scène depuis des vibrations multipoints de surface, sans se restreindre à des objets favorables acoustiquement.",
+      "ground_truth_arxiv_ids": ["2604.26678v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Pourquoi représenter la phase comme un scalaire euclidien pose-t-il problème dans la reconstruction ptychographique par deep learning ?",
+      "ground_truth": "La phase a une périodicité de 2π : un scalaire euclidien ne respecte pas cette topologie circulaire et introduit des artefacts aux discontinuités de phase (wrapping errors). La représentation circulaire et l'optimisation géométrique proposées respectent cette topologie, réduisant les artefacts tout en accélérant la reconstruction.",
+      "ground_truth_arxiv_ids": ["2604.26664v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Quel goulot d'étranglement SynSur tente-t-il de lever dans la détection de défauts industriels ?",
+      "ground_truth": "Le goulot d'étranglement n'est pas la capacité du modèle, mais la rareté des données de défauts étiquetées : les défauts sont rares, les annotations coûteuses, et constituer des ensembles d'entraînement équilibrés est lent. SynSur propose un pipeline end-to-end de génération synthétique de défauts de surface industriels pour pallier ce manque.",
+      "ground_truth_arxiv_ids": ["2604.26633v1"],
+      "domain": "Computer Vision",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Comment SnapPose3D lève-t-il l'ambiguïté de profondeur dans la levée 2D→3D des poses humaines ?",
+      "ground_truth": "SnapPose3D utilise un modèle de diffusion pour modéliser la distribution de probabilité sur les poses 3D plausibles à partir d'une seule image. Plutôt que de prédire une pose unique, il génère un ensemble de solutions potentielles couvrant l'espace des ambiguïtés de profondeur et d'incertitude articulaire.",
+      "ground_truth_arxiv_ids": ["2604.26620v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quel défaut structurel les MLLMs exhibent-ils dans la lecture de cadrans analogiques selon l'étude \"State Beyond Appearance\" ?",
+      "ground_truth": "Les MLLMs n'atteignent pas seulement de mauvaises performances sur la lecture de cadrans : ils échouent à maintenir la cohérence d'état, estimant la même grandeur différemment selon la présentation. Les sondes dans l'espace des features révèlent que les représentations internes encodent mal l'état physique (position de l'aiguille) par rapport à l'apparence visuelle générale.",
+      "ground_truth_arxiv_ids": ["2604.26614v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Quel mécanisme FunFace propose-t-il pour améliorer la robustesse de la reconnaissance faciale dans des conditions variées ?",
+      "ground_truth": "FunFace estime l'utilité et la norme des features pour chaque image, permettant au modèle de pondérer dynamiquement les représentations selon leur fiabilité. Cela renforce la robustesse dans des conditions variées (illumination, occlusion, basse résolution) sans dépendre d'un espace de features global unique.",
+      "ground_truth_arxiv_ids": ["2604.26598v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quel avantage Star-Fusion apporte-t-il à la détermination d'attitude céleste par rapport aux algorithmes \"Lost-in-Space\" classiques ?",
+      "ground_truth": "Star-Fusion est une architecture transformer multimodale qui fusionne plusieurs modalités de capteurs stellaires pour estimer l'orientation discrète sur la topologie sphérique. Elle surmonte la sensibilité au bruit des capteurs et la surcharge calculatoire des algorithmes LIS classiques en exploitant la structure géométrique sphérique de l'espace d'attitude.",
+      "ground_truth_arxiv_ids": ["2604.26582v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Quel manque AirZoo comble-t-il dans la recherche en vision 3D géométrique aérienne ?",
+      "ground_truth": "AirZoo est un dataset large-scale unifié pour la vision 3D géométrique aérienne. Il comble le manque de données de grande échelle et haute fidélité pour les vues aériennes : les benchmarks existants sont principalement orientés vues sol ou objets-centriques et ne capturent pas la complexité des géométries vues depuis les airs.",
+      "ground_truth_arxiv_ids": ["2604.26567v1"],
+      "domain": "Computer Vision",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Comment DenseStep2M traite-t-il les problèmes de bruit et d'incohérence temporelle des corpus de vidéos instructionnelles ?",
+      "ground_truth": "DenseStep2M est un pipeline génératif sans entraînement supplémentaire qui produit des annotations vidéo denses et structurées. Il traite les transcriptions ASR bruyantes et les segmentations temporelles incohérentes de corpus comme HowTo100M en générant des descriptions étape-par-étape alignées temporellement.",
+      "ground_truth_arxiv_ids": ["2604.26565v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quelle hypothèse centrale du raisonnement neuro-symbolique ce papier sur la compositionnalité remet-il en cause ?",
+      "ground_truth": "L'hypothèse que le raisonnement compositionnel émerge naturellement du grounding symbolique est remise en cause. Les auteurs montrent empiriquement que grounding et compositionnalité ne sont pas complémentaires : améliorer le grounding n'améliore pas automatiquement la généralisation compositionnelle hors distribution.",
+      "ground_truth_arxiv_ids": ["2604.26521v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Comment 3D-LENS aborde-t-il la réidentification aérienne-terrestre sans paires d'images cross-view annotées ?",
+      "ground_truth": "3D-LENS utilise une levée 3D à partir d'une vue unique pour synthétiser des vues aériennes à partir de vues terrestres. Cela crée des paires cross-view synthétiques sans annotations réelles, surmontant l'écart de domaine viewpoint qui rend la réidentification AG-ReID difficile.",
+      "ground_truth_arxiv_ids": ["2604.26520v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Pourquoi les méthodes de forensics proactives existantes sont-elles insuffisantes pour les GIFs deepfake selon GIFGuard ?",
+      "ground_truth": "Les travaux existants de forensics proactive sont conçus pour les images statiques et ne prennent pas en compte la dimension temporelle des GIFs. GIFGuard propose un filigranage spatiotemporel spécifiquement adapté aux médias à boucle courte, afin de détecter les manipulations deepfake dans les GIFs de réseaux sociaux.",
+      "ground_truth_arxiv_ids": ["2604.26519v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quel verrou MTCurv lève-t-il dans la quantification de la courbure des microtubules en microscopie fluorescente ?",
+      "ground_truth": "L'extraction fiable de la courbure depuis des images de fluorescence bruitées était difficile car les approches classiques (segmentation + squelettisation) introduisent des erreurs cumulées. MTCurv est un modèle deep learning qui cartographie directement la courbure des microtubules depuis les images brutes, sans passer par ces étapes intermédiaires.",
+      "ground_truth_arxiv_ids": ["2604.26517v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quelles exigences spécifiques les applications d'IA incarnée imposent-elles à la génération 3D, au-delà du réalisme visuel ?",
+      "ground_truth": "Les systèmes d'IA incarnée et robotiques requièrent des objets 3D physiquement plausibles (collision, masse, friction), diversifiés, à grande échelle et ancrés dans la réalité pour l'entraînement en simulation. Le réalisme visuel seul est insuffisant : les propriétés physiques, les affordances et la précision géométrique sont essentielles.",
+      "ground_truth_arxiv_ids": ["2604.26509v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Comment la communication sémantique progressive permet-elle de déployer des VLMs sur des dispositifs edge à ressources limitées ?",
+      "ground_truth": "Le framework divise l'inférence entre le dispositif edge et le cloud : le dispositif extrait une représentation sémantique compacte et ne transmet que les informations pertinentes plutôt que les données brutes. La progressivité permet d'adapter le débit de transmission à la bande passante disponible, réduisant la dépendance à un cloud permanent.",
+      "ground_truth_arxiv_ids": ["2604.26508v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quelle limitation du Classifier-Free Guidance (CFG) standard les auteurs de \"Delta Score Matters!\" identifient-ils ?",
+      "ground_truth": "Le CFG standard utilise une mise à l'échelle globalement uniforme du gradient de guidance, sans tenir compte de l'hétérogénéité spatiale des images. Les auteurs proposent un guidance adaptatif multi-guidance spatialement conscient, pondérant le delta score selon la localisation spatiale pour mieux aligner la génération sur les prompts textuels.",
+      "ground_truth_arxiv_ids": ["2604.26503v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Quel phénomène inattendu \"Robust Alignment\" révèle-t-il dans l'entraînement adversarial des DNNs ?",
+      "ground_truth": "Les auteurs découvrent pour la première fois qu'en faisant varier la perturbation d'entrée lors de l'entraînement adversarial, le compromis entre précision sur données propres et robustesse adversariale peut être atténué. Ce phénomène permet d'harmoniser les deux objectifs sans les traiter comme fondamentalement opposés.",
+      "ground_truth_arxiv_ids": ["2604.26496v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "En quoi le codage adaptatif par transformée diffère-t-il de la compression visuelle classique pour les machines ?",
+      "ground_truth": "Contrairement à la compression classique centrée sur la reconstruction perceptuelle pour l'humain, ce travail cible la compression d'embeddings sémantiques pour l'inférence machine. La transformée adaptative est apprise pour maximiser l'utilité de la représentation compressée pour des tâches downstream, plutôt que la qualité visuelle.",
+      "ground_truth_arxiv_ids": ["2604.26492v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quelle architecture Three-Step Nav adopte-t-il pour la navigation vision-langage en zero-shot dans des environnements inconnus ?",
+      "ground_truth": "Three-Step Nav est un planificateur hiérarchique global-local qui utilise des MLLMs pour décomposer la navigation en trois étapes : planification globale de la trajectoire, navigation locale par évaluation des vues courantes, et décision de bas niveau. Cela permet de naviguer sans entraînement spécifique à la tâche de navigation.",
+      "ground_truth_arxiv_ids": ["2604.26946v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quel apport ProcFunc apporte-t-il à la génération 3D procédurale dans Blender pour l'IA ?",
+      "ground_truth": "ProcFunc est une bibliothèque Python pour Blender qui fournit des fonctions haut niveau pour créer, combiner, analyser et exécuter du code de génération procédurale 3D. Elle simplifie la création de grands datasets d'entraînement diversifiés pour l'IA 3D en abstrayant les détails bas niveau de l'API Blender.",
+      "ground_truth_arxiv_ids": ["2604.26943v1"],
+      "domain": "Computer Vision",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Comment World2VLM améliore-t-il le raisonnement spatial dynamique des VLMs sous mouvement egocentrique ?",
+      "ground_truth": "World2VLM distille l'imagination d'un modèle du monde dans un VLM : il génère des simulations mentales d'évolution de scènes sous mouvement egocentrique, puis transfère cette capacité au VLM par distillation. Cela permet au VLM de raisonner sur la dynamique spatiale sans nécessiter de grandes quantités de supervision spatiale supplémentaire.",
+      "ground_truth_arxiv_ids": ["2604.26934v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Comment l'illumination codée par couleur permet-elle la reconstruction volumétrique de scènes dynamiques à haute vitesse effective ?",
+      "ground_truth": "En encodant temporellement l'illumination dans différentes longueurs d'onde couleur, le système capture plusieurs instants temporels dans une seule image RGB classique (30-60 FPS). Cela contourne la limitation de bande passante des caméras conventionnelles sans nécessiter de capteurs haute vitesse spécialisés.",
+      "ground_truth_arxiv_ids": ["2604.26920v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Quelle difficulté AnimateAnyMesh++ surmonte-t-il dans la génération de contenu 4D animé piloté par texte ?",
+      "ground_truth": "La génération de modèles 3D animés de haute qualité est difficile en raison de la complexité des distributions spatio-temporelles et de la rareté des données 4D d'entraînement. AnimateAnyMesh++ est un framework feed-forward qui génère des animations de mesh 3D pilotées par texte sans recourir à des optimisations longues par instance.",
+      "ground_truth_arxiv_ids": ["2604.26917v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quels défis couplés le réseau de calibration sémantique graphique résout-il pour la segmentation RGBT de drones ?",
+      "ground_truth": "Le travail s'attaque à deux défis couplés : le désalignement spatial cross-modal dû à la parallaxe des capteurs et aux vibrations de la plateforme UAV, et la confusion sémantique sévère entre les modalités RGB et thermique. Le réseau graphique calibre sémantiquement les features pour aligner les deux modalités malgré ces perturbations.",
+      "ground_truth_arxiv_ids": ["2604.26893v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Pourquoi la personnalisation de stickers à partir d'une seule image est-elle particulièrement difficile dans la génération diffusion ?",
+      "ground_truth": "Avec une seule référence, les méthodes de fine-tuning au test (TTF) tendent à sur-apprendre l'apparence exacte et peinent à éditer les attributs demandés dans le prompt. SEAL intègre des informations sémantiques via un dataset sticker-tag large-scale pour mieux capturer le concept cible et permettre des éditions d'attributs explicites.",
+      "ground_truth_arxiv_ids": ["2604.26883v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quelle innovation UAPAR apporte-t-il à la reconnaissance d'attributs pédestres par rapport aux méthodes déterministes ?",
+      "ground_truth": "UAPAR est le premier framework de reconnaissance d'attributs pédestres basé sur l'apprentissage profond évidentiel (EDL) et conscient de l'incertitude. À la différence des méthodes déterministes classiques, il quantifie l'incertitude de chaque prédiction, permettant de distinguer les attributs fiablement reconnus de ceux ambigus.",
+      "ground_truth_arxiv_ids": ["2604.26873v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quel manque les représentations pixel-level actuelles ont-elles pour les scènes 3D dynamiques, selon ce travail sur les apprenants in-context linéaires ?",
+      "ground_truth": "Les modèles de vision existants manquent de représentations qui encodent efficacement les propriétés spatio-temporelles au niveau pixel pour les scènes dynamiques : ils sont soit entraînés sur images statiques, soit sur vidéo sans ancrage 3D explicite. Le travail propose des features pixel-level combinant propriétés spatiales 3D et temporelles via des apprenants in-context linéaires.",
+      "ground_truth_arxiv_ids": ["2604.26488v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Comment les modèles de fondation hyperspectral peuvent-ils être transférés à de nouveaux domaines spectraux avec peu de données ?",
+      "ground_truth": "Le travail utilise des techniques cross-modalité pour faire le pont entre imagerie RGB et hyperspecturale en sensing proximal, permettant de transférer les représentations apprises sur un domaine spectral à d'autres sans réentraînement complet. Cela est particulièrement utile quand les données hyperspectrielles du domaine cible sont limitées.",
+      "ground_truth_arxiv_ids": ["2604.26478v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Quelles caractéristiques des documents financiers scannés rendent l'extraction d'informations structurées difficile pour les workflows KYC ?",
+      "ground_truth": "Ces documents sont typiquement non machine-readable, bruités et visuellement hétérogènes, multilingues, couvrent des dizaines de pages tout en contenant peu d'informations structurées éparpillées. Le pipeline multistage proposé traite cette complexité en combinant OCR, segmentation et extraction spécialisée pour les workflows KYC industriels.",
+      "ground_truth_arxiv_ids": ["2604.26462v1"],
+      "domain": "Computer Vision",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Comment PKS4 réduit-il le coût quadratique de l'attention dense pour la compréhension de vidéos longues ?",
+      "ground_truth": "PKS4 adapte les State Space Models (SSM) à la vidéo avec des scanners d'espace d'état sélectifs cinématiques parallèles, évitant l'attention dense quadratique pour les longues séquences. La parallélisation des scans cinématiques permet une modélisation temporelle efficace tout en capturant les dépendances à long terme.",
+      "ground_truth_arxiv_ids": ["2604.26461v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Quelle observation clé motive l'approche Last-Layer-Centric pour l'estimation de profondeur monoculaire avec DINOv3 ?",
+      "ground_truth": "Les travaux précédents échantillonnent un ensemble fixe de couches intermédiaires de DINO pour la prédiction dense. Les auteurs montrent que les dernières couches du transformer encodent une connaissance géométrique 3D plus riche. En se concentrant sur la recombinaison des features des dernières couches, on libère cette connaissance géométrique latente.",
+      "ground_truth_arxiv_ids": ["2604.26454v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Comment la détection multimodale de deepfakes par empreintes forensiques cross-modales diffère-t-elle des approches binaires classiques ?",
+      "ground_truth": "Au lieu d'une classification binaire susceptible de s'accrocher à des artefacts spécifiques au dataset, ce travail utilise l'attribution pour identifier les empreintes forensiques cross-modales entre audio et vidéo. Cette approche est plus interprétable et généralise mieux aux deepfakes non vus en se concentrant sur les incohérences audio-visuelles sémantiques.",
+      "ground_truth_arxiv_ids": ["2604.26453v1"],
+      "domain": "Computer Vision",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Quelle question méthodologique ce travail sur le diagnostic COVID-19 par X-ray soulève-t-il concernant la segmentation pulmonaire ?",
+      "ground_truth": "La plupart des travaux existants n'ont pas considéré la segmentation pulmonaire comme prétraitement. Ce travail étudie empiriquement si l'augmentation de données et la segmentation sont toujours nécessaires, et dans quelles conditions elles apportent un bénéfice réel pour le diagnostic automatisé des maladies respiratoires.",
+      "ground_truth_arxiv_ids": ["2604.26437v1"],
+      "domain": "Computer Vision",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Quel mécanisme QYOLO propose-t-il pour réduire la surcharge computationnelle dans les backbones de détection temps réel ?",
+      "ground_truth": "QYOLO remplace les modules de bottleneck C2f coûteux dans les étapes profondes du backbone par un mélange de canaux partagé inspiré du quantique (Quantum Inspired Shared Channel Mixing). Cette approche réduit le nombre de paramètres et la charge de calcul tout en maintenant les performances de détection en temps réel.",
+      "ground_truth_arxiv_ids": ["2604.26435v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Comment le papier sur la délimitation des frontières de connaissances traite-t-il les hallucinations dans les grands VLMs ?",
+      "ground_truth": "Le travail propose de délimiter explicitement les frontières de connaissances paramétriques des VLMs pour qu'ils puissent refuser honnêtement les requêtes dépassant leurs connaissances. Cela s'attaque aux hallucinations factuelles en domaines long-tail ou spécialisés, en enseignant au modèle à distinguer ce qu'il sait de ce qu'il ne sait pas.",
+      "ground_truth_arxiv_ids": ["2604.26419v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Quel parallèle les auteurs établissent-ils entre les Sparse Autoencoders pour LLMs et leur application aux Vision Transformers ?",
+      "ground_truth": "Les SAEs ont démontré leur succès pour interpréter les LLMs en décomposant leurs représentations denses en composantes sparses et sémantiques. Ce travail étend cette idée aux Vision Transformers (ViTs) pour analyser les structures latentes et améliorer la détection out-of-distribution, explorant les composantes visuelles sparses interprétables.",
+      "ground_truth_arxiv_ids": ["2604.26409v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Pourquoi la détection d'objets en few-shot avec appariement de prototypes découplé est-elle particulièrement pertinente dans les contextes industriels ?",
+      "ground_truth": "Les systèmes industriels nécessitent habituellement de grands datasets annotés, coûteux à collecter, surtout quand l'inventaire d'objets change fréquemment. L'appariement découplé de prototypes avec Vision Foundation Models permet d'ajouter de nouvelles catégories d'objets avec très peu d'exemples annotés, sans réentraînement complet du modèle.",
+      "ground_truth_arxiv_ids": ["2604.26404v1"],
+      "domain": "Computer Vision",
+      "difficulty": "medium"
+    }
+  ]
+}

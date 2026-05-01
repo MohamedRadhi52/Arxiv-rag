@@ -1,0 +1,57 @@
+# Environment
+.env
+.env.*
+!.env.example
+.codex
+.claude/
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data (poids et caches)
+data/raw_pdfs/*
+!data/raw_pdfs/.gitkeep
+data/chroma_db/*
+!data/chroma_db/.gitkeep
+data/parsed_text/*
+!data/parsed_text/.gitkeep
+data/metadata.json
+eval/results/*
+!eval/results/.gitkeep
+
+# Models cache
+.cache/
+models/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Logs
+*.log
+logs/
+
+# Coverage / reports
+.coverage
+coverage.xml
+htmlcov/
